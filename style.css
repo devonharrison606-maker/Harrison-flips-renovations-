@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0a;
+  color: #f5f5f5;
+}
+
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, #ff6a00, #000);
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.4rem;
+  color: #ddd;
+}
+
+.cta-buttons {
+  margin: 30px 0;
+}
+
+.btn {
+  padding: 16px 32px;
+  text-decoration: none;
+  margin: 10px;
+  display: inline-block;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.primary {
+  background: #ff6a00;
+  color: #000;
+}
+
+.secondary {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.trust {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  background: #111;
+  padding: 20px;
+  text-align: center;
+}
+
+.services, .proof, .form-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  background: #151515;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.testimonials blockquote {
+  font-style: italic;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.form-section form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin: 10px 0;
+  padding: 14px;
+  border-radius: 4px;
+  border: none;
+}
+
+form button {
+  padding: 16px;
+  background: #ff6a00;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  background: #000;
+  color: #777;
+}
+
+.hidden {
+  display: none;
+}
